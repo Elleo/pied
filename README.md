@@ -19,3 +19,7 @@ Pied makes it simple to install and manage text-to-speech <a href="https://githu
 4. Build: `flutter build linux --release` (Or without `--release` if you want a debug build)
 
 You'll then find the compiled output in `build/linux/<arch>/release/bundle/`
+
+## AI Policy
+
+Generative AI makes me sad, therefore I request that you please refrain from attempting to make any contributions using it.
